@@ -62,6 +62,9 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // EMS Nexus Custom Colors
+        'ems-dark-blue': '#001f4d',
+        'ems-gold': '#d4af37',
       },
       borderRadius: {
         lg: "var(--radius)",

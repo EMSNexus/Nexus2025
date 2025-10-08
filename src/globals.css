@@ -49,6 +49,10 @@
     --sidebar-border: 220 13% 91%;
 
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* EMS Nexus Custom Colors */
+    --ems-dark-blue: 0 100% 15%; /* #001f4d */
+    --ems-gold: 43 70% 65%; /* #d4af37 */
   }
 
   .dark {
@@ -87,6 +91,10 @@
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* EMS Nexus Custom Colors for Dark Mode */
+    --ems-dark-blue: 220 84% 10%; /* A darker blue for dark mode */
+    --ems-gold: 43 70% 65%; /* Gold remains the same */
   }
 }
 
@@ -97,5 +105,9 @@
 
   body {
     @apply bg-background text-foreground;
+    font-family: "Poppins", "Open Sans", sans-serif; /* Applying requested fonts */
   }
 }
+
+/* Import Poppins and Open Sans from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap');
